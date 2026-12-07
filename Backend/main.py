@@ -79,7 +79,7 @@ in_ft = model.classifier[-1].in_features
 model.classifier[-1] = nn.Linear(in_ft, num_classes)
 
 # Load your saved weights
-model.load_state_dict(torch.load("plantdoc_mobilenet_v3.pth", map_location=device))
+model.load_state_dict(torch.load("mobilenet_v3_large_primary.pth", map_location=device))
 model.to(device)
 model.eval()
 
